@@ -1,0 +1,6 @@
+.DS_Store
+
+*.pth
+*.sh
+__pycache__/
+*.py[cod]
